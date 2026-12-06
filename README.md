@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hello. I am Saahil Banatwalla.
+MBIS student at ANU (graduating Nov 2027) · Background in finance & international business
+Interested in digital transformation, business analysis, data and project management
+
+## 🔧 Skills
+Python · SQL · Data visualisation · Process modelling (DFDs, Lucidchart) · Business cases & NPV
+
 
 <!--
 **saahilbanatwalla/saahilbanatwalla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
